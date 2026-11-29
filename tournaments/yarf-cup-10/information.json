@@ -2,7 +2,6 @@
   "name": "Yarf Cup 10",
   "series": "YARF CUP",
   "organizer": "YARF CUP",
-  "status": "upcoming",
   "type": "online",
   "location": "СНГ",
   "game": "Dota 2",
@@ -16,13 +15,13 @@
     "Турнир проводится при наборе ЛЮБОГО количества команд"
   ],
   "pts_cap": null,
-  "prize_pool": "1500 ₽",
+  "prize_pool": "1 500 ₽",
   "description": "Онлайн турнир 5х5 по Dota 2 от YARF CUP. Начало турнира в 12:00 МСК. Лобби создаёт верхняя команда по турнирной сетке. Опоздание более 10 минут приравнивается к техническому поражению. Участие бесплатное.",
   "links": {},
   "prizes": [
     {
       "place": 1,
-      "prize": "1500 ₽"
+      "prize": "1 500 ₽"
     }
   ],
   "streams": []

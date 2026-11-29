@@ -6,7 +6,7 @@
     },
     {
       "place": 2,
-      "team": "DF Youth"
+      "team": "DRAGFIRE YOUTH"
     },
     {
       "place": 3,
@@ -53,7 +53,7 @@
             },
             {
               "id": "m3",
-              "team1": "DF Youth",
+              "team1": "DRAGFIRE YOUTH",
               "team2": "KoPoJ丨入CεBePa",
               "score1": 1,
               "score2": 0,
@@ -82,7 +82,7 @@
             },
             {
               "id": "m6",
-              "team1": "DF Youth",
+              "team1": "DRAGFIRE YOUTH",
               "team2": "Bedlam Blue",
               "winner": 1,
               "next": "m7"
@@ -96,7 +96,7 @@
             {
               "id": "m7",
               "team1": "Bociarnia",
-              "team2": "DF Youth",
+              "team2": "DRAGFIRE YOUTH",
               "score1": 1,
               "score2": 0,
               "next": "m8"
@@ -163,7 +163,7 @@
           "matches": [
             {
               "id": "m14",
-              "team1": "DF Youth",
+              "team1": "DRAGFIRE YOUTH",
               "team2": "Immortal Dragons",
               "score1": 1,
               "score2": 0,
@@ -178,7 +178,7 @@
             {
               "id": "m8",
               "team1": "Bociarnia",
-              "team2": "DF Youth",
+              "team2": "DRAGFIRE YOUTH",
               "score1": 2,
               "score2": 0
             }

@@ -56,7 +56,11 @@ function effectiveStatus(t) {
   const start = t.date_start, end = t.date_end || t.date_start;
   if (!start) return 'upcoming';
   if (today > end) return 'finished';
-  if (today >= start) return 'live';
+  if (today >= start) {
+    // В день старта до указанного start_time турнир ещё «Скоро» (и идёт обратный отсчёт)
+    if (today === start && hasTime(t) && Date.now() < startMs(t)) return 'upcoming';
+    return 'live';
+  }
   return 'upcoming';
 }
 /* ---------- Обратный отсчёт до старта ---------- */
@@ -336,7 +340,7 @@ async function homeView() {
 
 const LINK_LABELS = {
   challonge: 'Challonge', registration: 'Регистрация', rules: 'Регламент', stream: 'Трансляция', discord: 'Discord', telegram: 'Telegram',
-  vk: 'VK', youtube: 'YouTube', twitch: 'Twitch', site: 'Сайт',
+  vk: 'VK', youtube: 'YouTube', twitch: 'Twitch', site: 'Сайт', telegram_chat: 'Чат', chat: 'Чат', gridsport: 'Gridsport', gridsport_org: 'Gridsport',
 };
 const TYPES = { online: 'Онлайн', lan: 'LAN', hybrid: 'Онлайн + LAN' };
 

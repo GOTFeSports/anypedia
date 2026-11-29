@@ -2,7 +2,6 @@
   "name": "YARF CUP (1x1) #2",
   "series": "YARF CUP (1x1)",
   "organizer": "YARF CUP",
-  "status": "upcoming",
   "type": "online",
   "location": "СНГ",
   "game": "Dota 2",
@@ -18,7 +17,7 @@
   ],
   "pts_cap": null,
   "prize_pool": "1 000 ₽",
-  "description": "YARF CUP 1x1 — онлайн-турнир по Dota 2 для игроков СНГ с ограничением по ПТС: без ограничений на игрока, без ограничений на команду. Пройдёт 26.11.2026. Формат: Double Elimination, 1x1 Random Mid (Bo1, финал Bo3). Призовой фонд — 1 000 ₽. Организатор — YARF CUP.",
+  "description": "",
   "links": {
     "registration": "https://gridsport.ru/tournaments/69",
     "telegram": "https://t.me/yarfcup",
