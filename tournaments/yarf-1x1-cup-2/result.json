@@ -70,7 +70,7 @@
           "name": "Верхняя сетка · 1/4 финала",
           "bracket": "upper",
           "matches": [
-            { "id": "ub_4", "team1": "m1nd1", "team2": "skrymevetmo", "score1": "?", "score2": "?", "next": "ub_8" },
+            { "id": "ub_4", "team1": "m1nd1", "team2": "skrymevetmo", "score1": 0, "score2": 1, "next": "ub_8" },
             { "id": "ub_5", "team1": "kyomu", "team2": "flex", "score1": 1, "score2": 0, "next": "ub_8" },
             { "id": "ub_6", "team1": "rom4ik44", "team2": "XAPER", "score1": 1, "score2": 0, "next": "ub_9" },
             { "id": "ub_7", "team1": "wttt", "team2": "ciexxzd", "score1": 1, "score2": 0, "next": "ub_9" }
@@ -80,7 +80,7 @@
           "name": "Верхняя сетка · Полуфинал",
           "bracket": "upper",
           "matches": [
-            { "id": "ub_8", "team1": "kyomu", "team2": "", "winner": 1, "next": "ub_10" },
+            { "id": "ub_8", "team1": "kyomu", "team2": "skrymevetmo", "winner": 1, "next": "ub_10" },
             { "id": "ub_9", "team1": "rom4ik44", "team2": "wttt", "score1": 1, "score2": 0, "next": "ub_10" }
           ]
         },
