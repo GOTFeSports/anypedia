@@ -1,47 +1,336 @@
 {
-  "placements": [],
+  "placements": [
+    {
+      "place": 1,
+      "team": "Vnebo"
+    },
+    {
+      "place": 2,
+      "team": "useless"
+    },
+    {
+      "place": 3,
+      "label": "3–4",
+      "team": "1111"
+    },
+    {
+      "place": 4,
+      "label": "3–4",
+      "team": "System Over Talent"
+    },
+    {
+      "place": 5,
+      "label": "5–8",
+      "team": "Q-colds"
+    },
+    {
+      "place": 6,
+      "label": "5–8",
+      "team": "ritashidog + 4 bossa"
+    },
+    {
+      "place": 7,
+      "label": "5–8",
+      "team": "Last Dance"
+    },
+    {
+      "place": 8,
+      "label": "5–8",
+      "team": "Aogiri"
+    },
+    {
+      "place": 9,
+      "label": "9–16",
+      "team": "VRN"
+    },
+    {
+      "place": 10,
+      "label": "9–16",
+      "team": "Biberts"
+    },
+    {
+      "place": 11,
+      "label": "9–16",
+      "team": "losers"
+    },
+    {
+      "place": 12,
+      "label": "9–16",
+      "team": "zaLOOP"
+    },
+    {
+      "place": 13,
+      "label": "9–16",
+      "team": "Team noviy bog"
+    },
+    {
+      "place": 14,
+      "label": "9–16",
+      "team": "Team Prismatic"
+    },
+    {
+      "place": 15,
+      "label": "9–16",
+      "team": "potnie"
+    },
+    {
+      "place": 16,
+      "label": "9–16",
+      "team": "bbr5"
+    },
+    {
+      "place": 17,
+      "label": "17–32",
+      "team": "Favourite matchup"
+    },
+    {
+      "place": 18,
+      "label": "17–32",
+      "team": "Team Барни"
+    },
+    {
+      "place": 19,
+      "label": "17–32",
+      "team": "Team WW"
+    },
+    {
+      "place": 20,
+      "label": "17–32",
+      "team": "ASSC"
+    },
+    {
+      "place": 21,
+      "label": "17–32",
+      "team": "ДОЛБИМ ЛЁД"
+    },
+    {
+      "place": 22,
+      "label": "17–32",
+      "team": "67 stant ww team"
+    },
+    {
+      "place": 23,
+      "label": "17–32",
+      "team": "вазилиновое дрисло"
+    },
+    {
+      "place": 24,
+      "label": "17–32",
+      "team": "Team Nebula"
+    },
+    {
+      "place": 25,
+      "label": "17–32",
+      "team": "RASVET"
+    },
+    {
+      "place": 26,
+      "label": "17–32",
+      "team": "espada"
+    },
+    {
+      "place": 27,
+      "label": "17–32",
+      "team": "Broodmafiaa"
+    },
+    {
+      "place": 28,
+      "label": "17–32",
+      "team": "Aquatic"
+    },
+    {
+      "place": 29,
+      "label": "17–32",
+      "team": "Zzapyataya"
+    },
+    {
+      "place": 30,
+      "label": "17–32",
+      "team": "26"
+    },
+    {
+      "place": 31,
+      "label": "17–32",
+      "team": "NPL"
+    },
+    {
+      "place": 32,
+      "label": "17–32",
+      "team": "WinTr@de"
+    },
+    {
+      "place": 33,
+      "label": "33–46",
+      "team": "ЧИО РИО"
+    },
+    {
+      "place": 34,
+      "label": "33–46",
+      "team": "BLSS"
+    },
+    {
+      "place": 35,
+      "label": "33–46",
+      "team": "LLC"
+    },
+    {
+      "place": 36,
+      "label": "33–46",
+      "team": "BKB+TP"
+    },
+    {
+      "place": 37,
+      "label": "33–46",
+      "team": "pirati"
+    },
+    {
+      "place": 38,
+      "label": "33–46",
+      "team": "лучезарные"
+    },
+    {
+      "place": 39,
+      "label": "33–46",
+      "team": "sasiska team"
+    },
+    {
+      "place": 40,
+      "label": "33–46",
+      "team": "Team Feeders"
+    },
+    {
+      "place": 41,
+      "label": "33–46",
+      "team": "dcpDEMONS"
+    },
+    {
+      "place": 42,
+      "label": "33–46",
+      "team": "hypergamy team"
+    },
+    {
+      "place": 43,
+      "label": "33–46",
+      "team": "blessed gen"
+    },
+    {
+      "place": 44,
+      "label": "33–46",
+      "team": "Devochki"
+    },
+    {
+      "place": 45,
+      "label": "33–46",
+      "team": "Team P2hi"
+    },
+    {
+      "place": 46,
+      "label": "33–46",
+      "team": "Team Spitnri"
+    }
+  ],
   "stages": [
     {
       "type": "single_elim",
       "name": "Плей-офф",
       "rounds": [
         {
-          "name": "1/8 финала",
+          "name": "Раунд 1 (Bo1)",
           "bracket": "upper",
           "matches": [
-            { "id": "m1", "team1": "", "team2": "", "next": "m9" },
-            { "id": "m2", "team1": "", "team2": "", "next": "m9" },
-            { "id": "m3", "team1": "", "team2": "", "next": "m10" },
-            { "id": "m4", "team1": "", "team2": "", "next": "m10" },
-            { "id": "m5", "team1": "", "team2": "", "next": "m11" },
-            { "id": "m6", "team1": "", "team2": "", "next": "m11" },
-            { "id": "m7", "team1": "", "team2": "", "next": "m12" },
-            { "id": "m8", "team1": "", "team2": "", "next": "m12" }
+            { "id": "p1_1", "team1": "Q-colds", "team2": "", "bye": true, "next": "p2_1" },
+            { "id": "p1_2", "team1": "Aquatic", "team2": "pirati", "score1": 1, "score2": 0, "next": "p2_1" },
+            { "id": "p1_3", "team1": "Team Prismatic", "team2": "", "bye": true, "next": "p2_2" },
+            { "id": "p1_4", "team1": "ДОЛБИМ ЛЁД", "team2": "", "bye": true, "next": "p2_2" },
+            { "id": "p1_5", "team1": "Team Барни", "team2": "", "bye": true, "next": "p2_3" },
+            { "id": "p1_6", "team1": "bbr5", "team2": "hypergamy team", "score1": 1, "score2": 0, "next": "p2_3" },
+            { "id": "p1_7", "team1": "Team WW", "team2": "", "bye": true, "next": "p2_4" },
+            { "id": "p1_8", "team1": "System Over Talent", "team2": "blessed gen", "score1": 1, "score2": 0, "next": "p2_4" },
+            { "id": "p1_9", "team1": "Last Dance", "team2": "", "bye": true, "next": "p2_5" },
+            { "id": "p1_10", "team1": "espada", "team2": "Team Feeders", "score1": 1, "score2": 0, "next": "p2_5" },
+            { "id": "p1_11", "team1": "losers", "team2": "", "bye": true, "next": "p2_6" },
+            { "id": "p1_12", "team1": "ЧИО РИО", "team2": "WinTr@de", "score1": 0, "score2": 1, "next": "p2_6" },
+            { "id": "p1_13", "team1": "Vnebo", "team2": "", "bye": true, "next": "p2_7" },
+            { "id": "p1_14", "team1": "BKB+TP", "team2": "Zzapyataya", "score1": 0, "score2": 1, "next": "p2_7" },
+            { "id": "p1_15", "team1": "Biberts", "team2": "", "bye": true, "next": "p2_8" },
+            { "id": "p1_16", "team1": "Team Nebula", "team2": "Team P2hi", "score1": 1, "score2": 0, "next": "p2_8" },
+            { "id": "p1_17", "team1": "Favourite matchup", "team2": "", "bye": true, "next": "p2_9" },
+            { "id": "p1_18", "team1": "Aogiri", "team2": "лучезарные", "score1": 1, "score2": 0, "next": "p2_9" },
+            { "id": "p1_19", "team1": "Team noviy bog", "team2": "", "bye": true, "next": "p2_10" },
+            { "id": "p1_20", "team1": "67 stant ww team", "team2": "", "bye": true, "next": "p2_10" },
+            { "id": "p1_21", "team1": "VRN", "team2": "", "bye": true, "next": "p2_11" },
+            { "id": "p1_22", "team1": "LLC", "team2": "26", "score1": 0, "score2": 1, "next": "p2_11" },
+            { "id": "p1_23", "team1": "1111", "team2": "", "bye": true, "next": "p2_12" },
+            { "id": "p1_24", "team1": "BLSS", "team2": "NPL", "score1": 0, "score2": 1, "next": "p2_12" },
+            { "id": "p1_25", "team1": "ritashidog + 4 bossa", "team2": "", "bye": true, "next": "p2_13" },
+            { "id": "p1_26", "team1": "Broodmafiaa", "team2": "sasiska team", "score1": 1, "score2": 0, "next": "p2_13" },
+            { "id": "p1_27", "team1": "zaLOOP", "team2": "", "bye": true, "next": "p2_14" },
+            { "id": "p1_28", "team1": "вазилиновое дрисло", "team2": "Team Spitnri", "score1": 1, "score2": 0, "next": "p2_14" },
+            { "id": "p1_29", "team1": "useless", "team2": "", "bye": true, "next": "p2_15" },
+            { "id": "p1_30", "team1": "RASVET", "team2": "dcpDEMONS", "score1": 1, "score2": 0, "next": "p2_15" },
+            { "id": "p1_31", "team1": "ASSC", "team2": "", "bye": true, "next": "p2_16" },
+            { "id": "p1_32", "team1": "potnie", "team2": "Devochki", "score1": 1, "score2": 0, "next": "p2_16" }
           ]
         },
         {
-          "name": "1/4 финала",
+          "name": "Раунд 2 (Bo1)",
           "bracket": "upper",
           "matches": [
-            { "id": "m9", "team1": "", "team2": "", "next": "m13" },
-            { "id": "m10", "team1": "", "team2": "", "next": "m13" },
-            { "id": "m11", "team1": "", "team2": "", "next": "m14" },
-            { "id": "m12", "team1": "", "team2": "", "next": "m14" }
+            { "id": "p2_1", "team1": "Q-colds", "team2": "Aquatic", "score1": 1, "score2": 0, "next": "p3_1" },
+            { "id": "p2_2", "team1": "Team Prismatic", "team2": "ДОЛБИМ ЛЁД", "score1": 1, "score2": 0, "next": "p3_1" },
+            { "id": "p2_3", "team1": "Team Барни", "team2": "bbr5", "score1": 0, "score2": 1, "next": "p3_2" },
+            { "id": "p2_4", "team1": "Team WW", "team2": "System Over Talent", "score1": 0, "score2": 1, "next": "p3_2" },
+            { "id": "p2_5", "team1": "Last Dance", "team2": "espada", "score1": 1, "score2": 0, "next": "p3_3" },
+            { "id": "p2_6", "team1": "losers", "team2": "WinTr@de", "score1": 1, "score2": 0, "next": "p3_3" },
+            { "id": "p2_7", "team1": "Vnebo", "team2": "Zzapyataya", "score1": 1, "score2": 0, "next": "p3_4" },
+            { "id": "p2_8", "team1": "Biberts", "team2": "Team Nebula", "score1": 1, "score2": 0, "next": "p3_4" },
+            { "id": "p2_9", "team1": "Favourite matchup", "team2": "Aogiri", "score1": 0, "score2": 1, "next": "p3_5" },
+            { "id": "p2_10", "team1": "Team noviy bog", "team2": "67 stant ww team", "score1": 1, "score2": 0, "next": "p3_5" },
+            { "id": "p2_11", "team1": "VRN", "team2": "26", "score1": 1, "score2": 0, "next": "p3_6" },
+            { "id": "p2_12", "team1": "1111", "team2": "NPL", "score1": 1, "score2": 0, "next": "p3_6" },
+            { "id": "p2_13", "team1": "ritashidog + 4 bossa", "team2": "Broodmafiaa", "score1": 1, "score2": 0, "next": "p3_7" },
+            { "id": "p2_14", "team1": "zaLOOP", "team2": "вазилиновое дрисло", "score1": 1, "score2": 0, "next": "p3_7" },
+            { "id": "p2_15", "team1": "useless", "team2": "RASVET", "score1": 1, "score2": 0, "next": "p3_8" },
+            { "id": "p2_16", "team1": "ASSC", "team2": "potnie", "score1": 0, "score2": 1, "next": "p3_8" }
           ]
         },
         {
-          "name": "Полуфинал",
+          "name": "Раунд 3 (Bo1)",
           "bracket": "upper",
           "matches": [
-            { "id": "m13", "team1": "", "team2": "", "next": "m15" },
-            { "id": "m14", "team1": "", "team2": "", "next": "m15" }
+            { "id": "p3_1", "team1": "Q-colds", "team2": "Team Prismatic", "score1": 1, "score2": 0, "next": "p4_1" },
+            { "id": "p3_2", "team1": "bbr5", "team2": "System Over Talent", "score1": 0, "score2": 1, "next": "p4_1" },
+            { "id": "p3_3", "team1": "Last Dance", "team2": "losers", "score1": 1, "score2": 0, "next": "p4_2" },
+            { "id": "p3_4", "team1": "Vnebo", "team2": "Biberts", "score1": 1, "score2": 0, "next": "p4_2" },
+            { "id": "p3_5", "team1": "Aogiri", "team2": "Team noviy bog", "score1": 1, "score2": 0, "next": "p4_3" },
+            { "id": "p3_6", "team1": "VRN", "team2": "1111", "score1": 0, "score2": 1, "next": "p4_3" },
+            { "id": "p3_7", "team1": "ritashidog + 4 bossa", "team2": "zaLOOP", "score1": 1, "score2": 0, "next": "p4_4" },
+            { "id": "p3_8", "team1": "useless", "team2": "potnie", "score1": 1, "score2": 0, "next": "p4_4" }
           ]
         },
         {
-          "name": "Финал",
+          "name": "Четвертьфинал (Bo1)",
+          "bracket": "upper",
+          "matches": [
+            { "id": "p4_1", "team1": "Q-colds", "team2": "System Over Talent", "score1": 0, "score2": 1, "next": "p5_1" },
+            { "id": "p4_2", "team1": "Last Dance", "team2": "Vnebo", "score1": 0, "score2": 1, "next": "p5_1" },
+            { "id": "p4_3", "team1": "Aogiri", "team2": "1111", "score1": 0, "score2": 1, "next": "p5_2" },
+            { "id": "p4_4", "team1": "ritashidog + 4 bossa", "team2": "useless", "score1": 0, "score2": 1, "next": "p5_2" }
+          ]
+        },
+        {
+          "name": "Полуфинал (Bo1)",
+          "bracket": "upper",
+          "matches": [
+            { "id": "p5_1", "team1": "System Over Talent", "team2": "Vnebo", "score1": 0, "score2": 1, "next": "p6_1" },
+            { "id": "p5_2", "team1": "1111", "team2": "useless", "score1": 0, "score2": 1, "next": "p6_1" }
+          ]
+        },
+        {
+          "name": "Финал (Bo3)",
           "bracket": "final",
           "matches": [
-            { "id": "m15", "team1": "", "team2": "" }
+            { "id": "p6_1", "team1": "Vnebo", "team2": "useless", "score1": 2, "score2": 1 }
           ]
         }
       ]
